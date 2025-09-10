@@ -110,4 +110,4 @@ This collection is open source and available under the MIT licence. Use these pr
 
 ---
 
-*Happy coding with Cursor! 🎯* 
+*Happy coding with Cursor! 🎯* # CursorPrompts
